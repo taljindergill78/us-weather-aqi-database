@@ -13,8 +13,6 @@
 - [Usage](#-usage)
 - [Database Components](#-database-components)
 - [Project Requirements](#-project-requirements)
-- [Contributors](#-contributors)
-- [License](#-license)
 
 ## 🎯 Overview
 
